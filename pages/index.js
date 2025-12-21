@@ -1,6 +1,6 @@
 function Home()
 {
-    return <h1>AND THE WINNER IS... CLAIR OBSCUR EXPEDITION 33!!</h1>
+    return <h1>AND THE WINNER IS...</h1>
 }
 
 export default Home;
